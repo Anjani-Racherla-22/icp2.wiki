@@ -4,6 +4,7 @@
 ### Output of the first task
 ![](https://github.com/Anjani-Racherla-22/icp2/blob/main/icp2%20pic/Screenshot%20(511).png?raw=true)
 ![](https://github.com/Anjani-Racherla-22/icp2/blob/main/icp2%20pic/Screenshot%20(512).png?raw=true)
+### source code  of Inclass
 ![](https://github.com/Anjani-Racherla-22/icp2/blob/main/icp2%20pic/Screenshot%20(504).png?raw=true)
 ![](https://github.com/Anjani-Racherla-22/icp2/blob/main/icp2%20pic/Screenshot%20(505).png?raw=true)
 ![](https://github.com/Anjani-Racherla-22/icp2/blob/main/icp2%20pic/Screenshot%20(506).png?raw=true)
