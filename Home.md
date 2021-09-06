@@ -6,6 +6,7 @@
 ![](https://github.com/Anjani-Racherla-22/icp2/blob/main/icp2%20pic/Screenshot%20(512).png?raw=true)
 ### Created an Google tab 
 ![](https://github.com/Anjani-Racherla-22/icp2/blob/main/icp2%20pic/Screenshot%20(504).png?raw=true)
+### created an history tabs
 ![](https://github.com/Anjani-Racherla-22/icp2/blob/main/icp2%20pic/Screenshot%20(505).png?raw=true)
 ![](https://github.com/Anjani-Racherla-22/icp2/blob/main/icp2%20pic/Screenshot%20(506).png?raw=true)
 ![](https://github.com/Anjani-Racherla-22/icp2/blob/main/icp2%20pic/Screenshot%20(507).png?raw=true)
