@@ -15,5 +15,6 @@
 ### Created an color grid
 ![](https://github.com/Anjani-Racherla-22/icp2/blob/main/icp2%20pic/Screenshot%20(496).png?raw=true)
 ![](https://github.com/Anjani-Racherla-22/icp2/blob/main/icp2%20pic/Screenshot%20(497).png?raw=true)
+### Output of the cube shaped color grid
 ![](https://github.com/Anjani-Racherla-22/icp2/blob/main/icp2%20pic/Screenshot%20(498).png?raw=true)
 
